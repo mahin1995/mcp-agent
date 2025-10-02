@@ -1,0 +1,29 @@
+{
+  "name": "mcp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node server.ts && ts-node agent.ts",
+    "build": "tsc",
+    "server": "node ./dist/server.js",
+    "agent": "ts-node ./src/agent.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.0",
+    "@types/node": "^24.3.1",
+    "node-fetch": "^3.3.2",
+    "openai": "^5.20.1",
+    "ts-node": "^10.9.2",
+    "ws": "^8.18.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.18.1",
+    "typescript": "^5.9.2"
+  }
+}
